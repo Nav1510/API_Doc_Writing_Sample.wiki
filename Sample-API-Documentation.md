@@ -40,7 +40,7 @@ Use the endpoint: `[/v1/orders](https://api.razorpay.com/v1/orders)`
 ### Responses
 Responses will return standard codes.
 
-Response Code `200: OK`
+Response Code `200: OK`\
 `{
     "amount": 10000,
     "amount_due": 10000,
