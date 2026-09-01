@@ -29,4 +29,13 @@ the authentication configuration would look like:
 |Create order|`POST`|`/v1/orders`|Creates an order for the payment|
 |Fetch order|`GET`|`/v1/orders/{order_id}`|Retrieves details of a specific order|
 |Fetch all orders|`GET`|`/v1/orders`|Retrieves the list of created orders|
-|Update order|`PATCH`|`/v1/orders/{order_id}`|Updates details of an order|
+
+## Create an Order
+Creates an order using the basic details such as payment amount and currency.
+
+### Endpoint
+POST /v1/orders
+**Note:** Append this endpoint to the Base URL to initiate this API request.
+
+### Request Headers
+ 
