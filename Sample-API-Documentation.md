@@ -40,7 +40,9 @@ Use the endpoint: `[/v1/orders](https://api.razorpay.com/v1/orders)`
 ### Responses
 Responses will return standard codes.
 
-Response Code `200: OK`\
+**Code `200: OK`**: Returned when the request is successful.
+
+```json
 `{
     "amount": 10000,
     "amount_due": 10000,
@@ -58,8 +60,20 @@ Response Code `200: OK`\
     "receipt": "Receipt no. 1",
     "status": "created"
 }`
+```
+**Code `400: Bad Request`**: Returned when the request contains an invalid value for a parameter such as `receipt`; the value must conform to the expected format and length.
+
+```json
+`{
+    "error": {
+        "code": "BAD_REQUEST_ERROR",
+        "description": "Authentication failed"
+    }
+}`
+```
+The `receipt` parameter is used to associate the Razorpay order with the corresponding order in your application. For example, you can pass ORD-10025 as the receipt value for your internal order number 10025.
 
 ### Parameters
 |Parameter|Type|Required|Description|
 |---|---|---|---|
-|`receipt`|string|No|A unique identifier for the order provided by the merchant. Use this parameter to associate the Razorpay order with the corresponding order in your application. For example, you can pass ORD-10025 as the receipt value for your internal order number 10025.|
+|`receipt`|string|No|A unique identifier for the order provided by the merchant.|
