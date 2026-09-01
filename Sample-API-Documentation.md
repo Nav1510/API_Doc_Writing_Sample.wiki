@@ -21,3 +21,12 @@ the authentication configuration would look like:
 
 `Username: rzp_test_123456789`\
 `Password: your_key_secret`
+
+## Supported Requests
+
+|Request|HTTP Method|Endpoint|Description|
+|---|---|---|---|
+|Create order|`POST`|`/v1/orders`|Creates an order for the payment|
+|Fetch order|`GET`|`/v1/orders/{order_id}`|Retrieves details of a specific order|
+|Fetch all orders|`GET`|`/v1/orders`|Retrieves the list of created orders|
+|Update order|`PATCH`|`/v1/orders/{order_id}`|Updates details of an order|
