@@ -27,8 +27,6 @@ the authentication configuration would look like:
 |Request|HTTP Method|Endpoint|Description|
 |---|---|---|---|
 |Create order|`POST`|`/v1/orders`|Creates an order for the payment|
-|Fetch order|`GET`|`/v1/orders/{order_id}`|Retrieves details of a specific order|
-|Fetch all orders|`GET`|`/v1/orders`|Retrieves the list of created orders|
 
 ## Create an Order
 Use the `Create an Order` request to create an order and generate a unique order ID by specifying basic details such as the amount and currency.
